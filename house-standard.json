@@ -1,8 +1,8 @@
 {
   "standard": "integrator-consulting-house-standard",
-  "version": "0.3.0",
-  "published": "2026-09-14",
-  "review_by": "2026-12-07",
+  "version": "0.3.1",
+  "published": "2026-12-04",
+  "review_by": "2027-03-12",
   "review_interval_days": 100,
   "source_of_truth": "repos/integrator-consulting/.github/contents/house-standard.json",
 
