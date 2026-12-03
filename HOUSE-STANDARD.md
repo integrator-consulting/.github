@@ -1,6 +1,6 @@
 # Integrator Consulting House Standard
 
-**Version 0.3.0 · September 2026 · next review December 2026**
+**Version 0.3.1 · December 2026 · next review March 2027**
 
 This is how Integrator Consulting sets up and runs every code organization and every repository it operates — its own and those it builds for clients. Nothing here is proprietary. It is the ordinary discipline of a careful engineering shop, written down so that it is applied the same way every time and can be checked. This document travels with every repository we create.
 
@@ -59,10 +59,11 @@ Some items are enforced by the platform once set (two-factor, permissions, branc
 
 ## Revision history
 
+- **0.3.1 (2026-12-04)** — the 100-day review: every item re-read against the platform; no check added, tightened, removed or changed in meaning; the next review is due by 2027-03-12.
 - **0.3.0 (2026-09-14)** — REPO-01 split: `private` and `default_branch` stay an automated check; automatic deletion of head branches becomes REPO-13, verified by a person, because a read-only checker cannot see that setting.
 - **0.1.1 (2026-09-08)** — after an independent review: review distinguished from pull request (REPO-02); secret-scanning claim made honest, history scan and rotation added (REPO-07, ORG-06); exceptions gain approver and approval date (Exceptions); "quarterly" defined as 100 days (ORG-08, Versions); per-repository coverage for rulesets and dependency alerts (ORG-04, ORG-05); content checks for required files (REPO-06, REPO-08, REPO-09); stamp carries digest and required checks; required-but-unevaluable items fail (REPO-11); report language never says "compliant."
 - **0.1.0 (2026-09-07)** — first edition.
 
 ---
 
-*Integrator Consulting, LLC · House Standard 0.3.0 · Questions and proposed changes go to the maintainer named in `CODEOWNERS`.*
+*Integrator Consulting, LLC · House Standard 0.3.1 · Questions and proposed changes go to the maintainer named in `CODEOWNERS`.*
